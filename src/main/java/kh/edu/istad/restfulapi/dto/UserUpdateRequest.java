@@ -1,4 +1,11 @@
 package kh.edu.istad.restfulapi.dto;
 
-public class UserUpdateRequest {
+import java.util.UUID;
+
+public record UserUpdateRequest(
+        UUID id,
+        String fullName,
+        Boolean isActive
+) {
+
 }
